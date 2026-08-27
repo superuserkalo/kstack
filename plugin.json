@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kstack",
+  "version": "0.1.0",
+  "description": "Practical code quality and performance skills for coding agents.",
+  "repository": "https://github.com/superuserkalo/kstack",
+  "keywords": [
+    "engineering",
+    "code-quality",
+    "maintainability",
+    "performance",
+    "rust",
+    "agent-skills"
+  ]
+}

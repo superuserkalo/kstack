@@ -1,0 +1,179 @@
+{
+  "chapters": [
+    {
+      "bytes": 1607,
+      "reference": "references/introduction.md",
+      "sha256": "c283e6362fc11e289bd4e5ffd4820bd60a88b4438bd3afde444c4e006761fbbd",
+      "source": "src/introduction.md",
+      "title": "Introduction",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/introduction.md"
+    },
+    {
+      "bytes": 3094,
+      "reference": "references/benchmarking.md",
+      "sha256": "ade47afe39debd038fa7343dc280497b2adf9b0fe0980b2525dfe55d7a5899ed",
+      "source": "src/benchmarking.md",
+      "title": "Benchmarking",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/benchmarking.md"
+    },
+    {
+      "bytes": 20230,
+      "reference": "references/build-configuration.md",
+      "sha256": "fde14fab2ec5189e2bd68bba90b490cf87290179dacc486f82dd140a8b10afa5",
+      "source": "src/build-configuration.md",
+      "title": "Build Configuration",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/build-configuration.md"
+    },
+    {
+      "bytes": 2274,
+      "reference": "references/linting.md",
+      "sha256": "e5c697b6bc3609f33b252140e58f9b4e3bac195eed979d4dd34e3bcc024a54d5",
+      "source": "src/linting.md",
+      "title": "Linting",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/linting.md"
+    },
+    {
+      "bytes": 6472,
+      "reference": "references/profiling.md",
+      "sha256": "a4a3286b94bf55368b1a494c9895bd5b7773ea9b8bf82b9d323063bc6b565510",
+      "source": "src/profiling.md",
+      "title": "Profiling",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/profiling.md"
+    },
+    {
+      "bytes": 4538,
+      "reference": "references/inlining.md",
+      "sha256": "8d6e3354ac72d61c8279a113bf85f8abfb50dacf690169ccc3ff9020d792f817",
+      "source": "src/inlining.md",
+      "title": "Inlining",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/inlining.md"
+    },
+    {
+      "bytes": 4037,
+      "reference": "references/hashing.md",
+      "sha256": "bf284cb365b89f6fe2cb1e9d9c1ab928129fd97b7f0294a1becc98037dba94e3",
+      "source": "src/hashing.md",
+      "title": "Hashing",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/hashing.md"
+    },
+    {
+      "bytes": 20816,
+      "reference": "references/heap-allocations.md",
+      "sha256": "ab826a6a9f1917a4250d9f85279571f94605fdfde5afa5ec283b19ec52d233f2",
+      "source": "src/heap-allocations.md",
+      "title": "Heap Allocations",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/heap-allocations.md"
+    },
+    {
+      "bytes": 7586,
+      "reference": "references/type-sizes.md",
+      "sha256": "1f9e4a832c99c806e3b5e2e781dfbd8ccff19e370360240b3df96d79dca376d5",
+      "source": "src/type-sizes.md",
+      "title": "Type Sizes",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/type-sizes.md"
+    },
+    {
+      "bytes": 5053,
+      "reference": "references/standard-library-types.md",
+      "sha256": "9aa3ba701734354f5a0526e88b69b714eda2a832c4d3175a7ce1364a92faab1d",
+      "source": "src/standard-library-types.md",
+      "title": "Standard Library Types",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/standard-library-types.md"
+    },
+    {
+      "bytes": 5077,
+      "reference": "references/iterators.md",
+      "sha256": "7a465f197cbd67a2e461d3f1b2199f06311a9ecc11598e11ce458e617e0d7277",
+      "source": "src/iterators.md",
+      "title": "Iterators",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/iterators.md"
+    },
+    {
+      "bytes": 1249,
+      "reference": "references/bounds-checks.md",
+      "sha256": "cc873a34841da6c4053b873c162e0e02534126810b56bf48d450d7a99d316640",
+      "source": "src/bounds-checks.md",
+      "title": "Bounds Checks",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/bounds-checks.md"
+    },
+    {
+      "bytes": 4576,
+      "reference": "references/io.md",
+      "sha256": "967a5b6df59a7210096ebca2399000fb9fc3cfc2cce3317eb10e4c1556f3d276",
+      "source": "src/io.md",
+      "title": "I/O",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/io.md"
+    },
+    {
+      "bytes": 1237,
+      "reference": "references/logging-and-debugging.md",
+      "sha256": "a3af0d478858aa542bb0b610f99a61f801b0fc8692ce2c46cbdd61ff0c2674a7",
+      "source": "src/logging-and-debugging.md",
+      "title": "Logging and Debugging",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/logging-and-debugging.md"
+    },
+    {
+      "bytes": 906,
+      "reference": "references/wrapper-types.md",
+      "sha256": "5b1e258aa0d54fdc83129468e713858cc2fd6f6383fee357f37871598e6134b9",
+      "source": "src/wrapper-types.md",
+      "title": "Wrapper Types",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/wrapper-types.md"
+    },
+    {
+      "bytes": 696,
+      "reference": "references/machine-code.md",
+      "sha256": "5d88569850b6a31fa9c94bf3321b579d81037cdef82db1c882cf8160ed3336a6",
+      "source": "src/machine-code.md",
+      "title": "Machine Code",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/machine-code.md"
+    },
+    {
+      "bytes": 932,
+      "reference": "references/parallelism.md",
+      "sha256": "748094cbd16ed5c8701a67bf8c8afe50d72fa8aae2b0b3457f86ab9bfdedcae0",
+      "source": "src/parallelism.md",
+      "title": "Parallelism",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/parallelism.md"
+    },
+    {
+      "bytes": 4059,
+      "reference": "references/general-tips.md",
+      "sha256": "d8081b12259c03251287de0593dc7c0b373f1ce7612a9c89bf8c1a28d3acf03f",
+      "source": "src/general-tips.md",
+      "title": "General Tips",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/general-tips.md"
+    },
+    {
+      "bytes": 5297,
+      "reference": "references/compile-times.md",
+      "sha256": "4a249d4aee2da6a458a67bb7cf54d7c85b42db8764876d55e8b601bb58ee94ba",
+      "source": "src/compile-times.md",
+      "title": "Compile Times",
+      "url": "https://github.com/nnethercote/perf-book/blob/a05dd0f15595e98aef45e5a15072c2a71dbe37ba/src/compile-times.md"
+    }
+  ],
+  "format_version": 1,
+  "generated": [
+    {
+      "bytes": 4476,
+      "path": "references/catalog.md",
+      "sha256": "34b649806a2fd0e04c2a6c7e3411d83542861dda498369810789322daeb30eda"
+    },
+    {
+      "bytes": 2883,
+      "path": "references/source-map.md",
+      "sha256": "a724ea4e1ad62a610cd38b8b73d58d2d48b2e7a742eb52f8663b016961a8dcae"
+    }
+  ],
+  "revision": "a05dd0f15595e98aef45e5a15072c2a71dbe37ba",
+  "supplements": [
+    {
+      "authorship": "plugin",
+      "bytes": 2966,
+      "path": "references/measurement-playbook.md",
+      "sha256": "228b4ef27736b5d459f3b190df02b72e603932f356c786ea6492abf1780d1c96"
+    }
+  ],
+  "upstream": "https://github.com/nnethercote/perf-book"
+}
